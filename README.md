@@ -1,2 +1,3 @@
 # cobol-check-automation
 COBOL Check Automation
+# Steps to run ...
