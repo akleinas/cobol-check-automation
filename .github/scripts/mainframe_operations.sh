@@ -11,7 +11,7 @@ export PATH=$PATH:/usr/lpp/zowe/cli/node/bin
 java -version
 
 # Set ZOWE_USERNAME
-ZOWE_USERNAME="Z99998" # Replace with the actual username
+ZOWE_USERNAME="Z68490" # Replace with the actual username
 
 # Change to the cobolcheck directory
 cd cobolcheck
@@ -41,9 +41,9 @@ run_cobolcheck() {
   if [ -f "CC##99.CBL" ]; then
   # Copy to the MVS dataset
     if cp CC##99.CBL "//'${ZOWE_USERNAME}.CBL($program)'"; then
-    echo "Copied CC##99.CBL to ${ZOWE_USERNAME}.CBL($program)"
+      echo "Copied CC##99.CBL to ${ZOWE_USERNAME}.CBL($program)"
     else
-    echo "Failed to copy CC##99.CBL to ${ZOWE_USERNAME}.CBL($program)"
+      echo "Failed to copy CC##99.CBL to ${ZOWE_USERNAME}.CBL($program)"
   fi
   else
     echo "CC##99.CBL not found for $program"
